@@ -24,7 +24,14 @@ Via the skills CLI (works for OpenCode, Claude Code, Codex, Cursor and more):
 npx skills add berrycow2/html-image-studio
 ```
 
-Or copy the folder into your agent's skills directory, for example
+As a Claude Code plugin marketplace:
+
+```text
+/plugin marketplace add berrycow2/html-image-studio
+/plugin install html-image-studio@html-image-studio
+```
+
+Or copy the skill folder into your agent's skills directory, for example
 `~/.config/opencode/skills/html-image-studio`.
 
 ## Requirements
@@ -40,13 +47,15 @@ Or copy the folder into your agent's skills directory, for example
 
 ## Use
 
+The bundled skill lives in `plugins/html-image-studio/skills/html-image-studio/`.
+
 ```bash
-scripts/html2png.sh picture.html output.png 1920 1080
+plugins/html-image-studio/skills/html-image-studio/scripts/html2png.sh picture.html output.png 1920 1080
 ```
 
 The script auto-detects a browser: Playwright Chromium, then a system Chromium,
-then Playwright Firefox. See `SKILL.md` for the manual one-line commands and the
-drawing rules.
+then Playwright Firefox. See the skill's `SKILL.md` for the manual one-line
+commands and the drawing rules.
 
 **The key step:** after every render, open the PNG with an image-reading tool and
 judge composition, empty areas, text legibility and edges. Never trust the code
@@ -54,18 +63,24 @@ blindly — that visual loop is what makes the result right.
 
 ## Examples
 
-- `examples/poster-demo.html` → `examples/poster-demo.png` (1200×675 poster).
-- `examples/grub-starfield-bg.html` — a starfield bootloader background.
+- `plugins/html-image-studio/skills/html-image-studio/examples/poster-demo.html`
+  → `.../poster-demo.png` (1200×675 poster).
+- `plugins/html-image-studio/skills/html-image-studio/examples/grub-starfield-bg.html`
+  — a starfield bootloader background.
 
 Both are plain HTML with Canvas; open them, read the code, render your own.
 
 ## Files
 
 ```
-SKILL.md            # instructions for the agent (English, canonical)
-SKILL.ru.md         # same in Russian
-scripts/html2png.sh # HTML -> PNG via headless browser
-examples/           # two worked examples
+.claude-plugin/marketplace.json   # Claude Code plugin marketplace
+plugins/html-image-studio/        # the plugin
+  .claude-plugin/plugin.json      # plugin manifest
+  skills/html-image-studio/
+    SKILL.md                      # instructions for the agent (English, canonical)
+    SKILL.ru.md                   # same in Russian
+    scripts/html2png.sh           # HTML -> PNG via headless browser
+    examples/                     # two worked examples
 ```
 
 ## License

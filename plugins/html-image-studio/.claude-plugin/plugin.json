@@ -1,0 +1,14 @@
+{
+  "name": "html-image-studio",
+  "displayName": "HTML Image Studio",
+  "version": "1.0.0",
+  "description": "Makes raster images by code: draw HTML+Canvas (or SVG), render to PNG with a headless browser, inspect the result visually and iterate.",
+  "author": {
+    "name": "Vladimir Biryukov (berrycow)",
+    "url": "https://github.com/berrycow2"
+  },
+  "homepage": "https://github.com/berrycow2/html-image-studio",
+  "repository": "https://github.com/berrycow2/html-image-studio",
+  "license": "MIT",
+  "keywords": ["images", "canvas", "html", "headless-browser", "png", "design"]
+}

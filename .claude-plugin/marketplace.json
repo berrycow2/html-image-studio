@@ -1,0 +1,18 @@
+{
+  "name": "html-image-studio",
+  "owner": {
+    "name": "Vladimir Biryukov (berrycow)",
+    "url": "https://github.com/berrycow2"
+  },
+  "description": "Agent skill that makes raster images from code: HTML+Canvas (or SVG) rendered to PNG with a headless browser.",
+  "plugins": [
+    {
+      "name": "html-image-studio",
+      "source": "./plugins/html-image-studio",
+      "description": "Makes raster images by code: draw HTML+Canvas (or SVG), render to PNG with a headless browser, inspect the result, iterate.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["images", "canvas", "html", "headless-browser", "png", "design"]
+    }
+  ]
+}
