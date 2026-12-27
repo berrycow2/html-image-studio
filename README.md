@@ -1,5 +1,7 @@
 # HTML Image Studio
 
+[![Listed on Claude Code Marketplace](https://www.claudemarketplace.net/badge/listed.svg)](https://www.claudemarketplace.net/skills/html-image-studio)
+
 An [agent skill](https://agentskills.io) that makes raster images **by code**:
 draw an HTML page (Canvas or SVG), render it to PNG with a headless browser,
 look at the result, fix the code, repeat. Exact graphics, reproducible output,

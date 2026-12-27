@@ -1,5 +1,7 @@
 # HTML Image Studio
 
+[![Listed on Claude Code Marketplace](https://www.claudemarketplace.net/badge/listed.svg)](https://www.claudemarketplace.net/skills/html-image-studio)
+
 Скилл для агента: делает растровые картинки **кодом**. Рисуй HTML-страницу
 (Canvas или SVG), рендерь её в PNG headless-браузером, посмотри результат,
 поправь код, повтори. Точная графика, повторяемый результат, без генеративной
